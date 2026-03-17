@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f5f5;
+}
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-bar {
+  background: #2563eb;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-bar a:hover {
+  text-decoration: underline;
+}
+
+.nav-bar .logout {
+  margin-left: auto;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.page h1 {
+  margin-top: 0;
+  color: #1e293b;
+}
+
+.page h3 {
+  color: #475569;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.placeholder-form,
+.placeholder-section {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 4px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+}
+
+.placeholder-form p,
+.placeholder-section p {
+  margin: 0.5rem 0;
+  color: #64748b;
+}
+
+.welcome {
+  font-size: 1.25rem;
+  color: #2563eb;
+}
+
+.note {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.login-page,
+.registration-page {
+  max-width: 400px;
+}
